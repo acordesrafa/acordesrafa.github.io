@@ -114,6 +114,7 @@
                 "Pan de Vida": { pdf: "Pan de Vida10049.pdf", tutorial: "", cover: "" },
                 "Perdona a tu pueblo Señor": { pdf: "Perdona a tu pueblo Señor10036.pdf", tutorial: "", cover: "" },
                 "Pescador de Hombres": { pdf: "Pescador de Hombres10018.pdf", tutorial: "", cover: "" },
+                "Pidiendo Limosna": { pdf: "Pidiendo Limosna 10060.pdf", tutorial: "", cover: "" },
                 "Por la vía dolorosa": { pdf: "Por la vía dolorosa10026.pdf", tutorial: "", cover: "" },
                 "Querido Padre": { pdf: "Querido Padre10019.pdf", tutorial: "", cover: "" },
                 "Recibe oh Padre Santo": { pdf: "Recibe oh Padre Santo10047.pdf", tutorial: "", cover: "" },
