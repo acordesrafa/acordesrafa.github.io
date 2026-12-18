@@ -32,7 +32,12 @@ jobs:
 
       - name: 💾 Guardar cambios automáticos
         run: |
-          git config --global user.name "Bot de Acordes Rafa"
-          git config --global user.email "bot@acordesrafa.com"
-          git add songs_data.js letras/ sitemap.xml
-          git diff --quiet && git diff --staged --quiet || (git commit -m "🤖 Actualización automática: PDFs recientes convertidos a texto SEO" && git push)
+          git config user.name "Bot de Acordes Rafa"
+          git config user.email "bot@acordesrafa.com"
+          git add songs_data.js letras/ sitemap.xml acordes.html cancionero_raw.txt
+          if git diff --cached --quiet; then
+            echo "No hay cambios generados por el script."
+          else
+            git commit -m "🤖 Actualización automática: PDFs recientes convertidos a texto SEO"
+            git push origin HEAD:main
+          fi

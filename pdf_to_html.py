@@ -7,7 +7,7 @@ Genera además páginas HTML estáticas por cada canción para mejorar el SEO (A
 Uso: python pdf_to_html.py
 Genera: 
 1. songs_data.js  (se incluye en acordes.html)
-2. Carpeta canciones/ con archivos HTML individuales
+2. Carpeta letras/ con archivos HTML individuales
 3. Actualiza sitemap.xml automáticamente
 """
 
